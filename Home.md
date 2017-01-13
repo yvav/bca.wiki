@@ -14,6 +14,6 @@ After you have installed project locally, you need to set up global environment
 
 Now to watch the result of your installations
 
-7. `ionic serve` (in your console) to watch the development in your computer browser
+7. `ionic serve --lab` (in your console) to watch the development in your computer browser
 8. `ionic platform add android` -> `ionic run android` -- lets you see your program on emulated phone or plug in your device to install it directly on it
 9. `ionic platform add ios` -> `ionic build ios` -> `ionic emulate ios` -- lets you work with Mac OS (works only on Apple products) 
